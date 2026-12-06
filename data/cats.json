@@ -10,5 +10,11 @@
     "name": "thomas",
     "age": 5,
     "active": true
+  },
+  {
+    "id": 3,
+    "name": "minerva",
+    "age": 24,
+    "active": true
   }
 ]
