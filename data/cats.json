@@ -16,5 +16,11 @@
     "name": "minerva",
     "age": 24,
     "active": true
+  },
+  {
+    "id": 4,
+    "name": "lukas",
+    "age": 6,
+    "active": true
   }
 ]

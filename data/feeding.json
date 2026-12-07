@@ -26,5 +26,12 @@
     "food": "chiki",
     "quantity_grams": 20,
     "date": "2026-12-06T18:01:03.6879517-05:00"
+  },
+  {
+    "id": 5,
+    "cat_id": 4,
+    "food": "nutrapro",
+    "quantity_grams": 20,
+    "date": "2026-12-06T18:54:44.160158-05:00"
   }
 ]

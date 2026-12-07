@@ -12,5 +12,12 @@
     "cat_id": 2,
     "date": "2026-11-14T23:36:57.8992454-05:00",
     "notes": "limpiar inmediatamente"
+  },
+  {
+    "id": 3,
+    "litter_box": "1",
+    "cat_id": 2,
+    "date": "2026-12-06T18:55:32.5777999-05:00",
+    "notes": "limpiar cada dia"
   }
 ]
